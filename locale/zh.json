@@ -1,0 +1,31 @@
+{
+  "webui-restart": {
+    "meta.name": "Web UI 重啟",
+    "meta.description": "為受監管的 DeepSeek Harness Web UI 新增安全重啟控制。",
+    "button.label": "重啟 Web UI",
+    "button.title": "重啟 Web UI 服務",
+    "button.scheduled": "重啟中...",
+    "confirm.title": "要重啟 Web UI 服務嗎？",
+    "confirm.body": "這會優雅地停止目前的 DeepSeek Harness Web UI 程序。若由 web-listener 監管，通常會自動恢復。進行中的 Agent 回合或背景工作可能被中斷，此頁面也會暫時斷線。",
+    "confirm.detail": "請只在你確實要重啟 Web UI 服務時使用。繼續前請先保存重要工作。",
+    "confirm.cancel": "取消",
+    "confirm.ok": "立即重啟",
+    "status.checking": "正在檢查重啟服務...",
+    "status.available": "重啟服務可用。",
+    "status.unavailable": "此執行環境無法使用重啟服務。",
+    "status.scheduled": "已排程重啟，頁面應會很快短暫斷線。",
+    "status.cancelled": "已取消重啟。",
+    "status.failed": "重啟請求失敗：{message}",
+    "status.remaining": "將在 {seconds} 秒後優雅退出",
+    "status.listener": "若由 web-listener 監管，服務通常會自動恢復。",
+    "action.cancelRestart": "取消重啟",
+    "action.close": "關閉",
+    "action.retry": "重試",
+    "diagnostics.title": "診斷資訊",
+    "diagnostics.pid": "PID",
+    "diagnostics.platform": "平台",
+    "diagnostics.requestedAt": "請求時間",
+    "diagnostics.reason": "原因",
+    "reason.user": "使用者從對話標題列按鈕請求"
+  }
+}

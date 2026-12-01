@@ -1,0 +1,31 @@
+{
+  "webui-restart": {
+    "meta.name": "Web UI Restart",
+    "meta.description": "Adds a safe restart control for supervised DeepSeek Harness Web UI.",
+    "button.label": "Restart Web UI",
+    "button.title": "Restart Web UI service",
+    "button.scheduled": "Restarting...",
+    "confirm.title": "Restart Web UI service?",
+    "confirm.body": "This will gracefully stop the current DeepSeek Harness Web UI process. If it is supervised by web-listener, it should come back automatically. Running agent turns or background jobs may be interrupted and this page will disconnect temporarily.",
+    "confirm.detail": "Use this only when you want the Web UI service to restart. Save important work before continuing.",
+    "confirm.cancel": "Cancel",
+    "confirm.ok": "Restart now",
+    "status.checking": "Checking restart service...",
+    "status.available": "Restart service is available.",
+    "status.unavailable": "Restart service is unavailable in this runtime.",
+    "status.scheduled": "Restart scheduled. The page should disconnect shortly.",
+    "status.cancelled": "Restart cancelled.",
+    "status.failed": "Restart request failed: {message}",
+    "status.remaining": "Graceful exit in {seconds}s",
+    "status.listener": "If supervised by web-listener, the service usually returns automatically.",
+    "action.cancelRestart": "Cancel restart",
+    "action.close": "Close",
+    "action.retry": "Retry",
+    "diagnostics.title": "Diagnostics",
+    "diagnostics.pid": "PID",
+    "diagnostics.platform": "Platform",
+    "diagnostics.requestedAt": "Requested at",
+    "diagnostics.reason": "Reason",
+    "reason.user": "User requested from conversation header button"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": "@ainlee/dsh-webui-restart",
+  "version": "0.2.2",
+  "private": false,
+  "type": "module",
+  "description": "Add a safe Web UI restart button to DeepSeek Harness.",
+  "license": "MIT",
+  "author": "ainlee",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib/*.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ainlee/dsh-webui-restart.git"
+  },
+  "homepage": "https://github.com/ainlee/dsh-webui-restart"
+}

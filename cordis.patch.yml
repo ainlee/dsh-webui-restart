@@ -1,0 +1,4 @@
+- insert:
+    - id: ainlee-webui-restart
+      name: '@ainlee/dsh-webui-restart'
+      config: {}
